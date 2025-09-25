@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form1</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>360</width><height>200</height></rect></property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <layout class="QHBoxLayout" name="h1">
+     <item><widget class="QPushButton" name="loadBtn"><property name="text"><string>Загрузить</string></property></widget></item>
+     <item><widget class="QPushButton" name="saveBtn"><property name="text"><string>Сохранить</string></property></widget></item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QFormLayout" name="form">
+     <item row="0" column="0"><widget class="QLabel" name="labelMax"><property name="text"><string>Максимум:</string></property></widget></item>
+     <item row="0" column="1"><widget class="QLineEdit" name="maxLine"/></item>
+     <item row="1" column="0"><widget class="QLabel" name="labelMin"><property name="text"><string>Минимум:</string></property></widget></item>
+     <item row="1" column="1"><widget class="QLineEdit" name="minLine"/></item>
+     <item row="2" column="0"><widget class="QLabel" name="labelAvg"><property name="text"><string>Среднее:</string></property></widget></item>
+     <item row="2" column="1"><widget class="QLineEdit" name="avgLine"/></item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

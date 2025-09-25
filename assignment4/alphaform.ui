@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>AlphaForm</class>
+ <widget class="QWidget" name="AlphaForm">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>600</width><height>400</height></rect></property>
+  <layout class="QVBoxLayout" name="v">
+   <item><widget class="QLabel" name="imageLabel"><property name="text"><string>Изображение</string></property></widget></item>
+   <item>
+    <layout class="QHBoxLayout" name="h">
+     <item><widget class="QPushButton" name="openBtn"><property name="text"><string>Открыть</string></property></widget></item>
+     <item><widget class="QSlider" name="alphaSlider"><property name="orientation"><enum>Qt::Horizontal</enum></property></widget></item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

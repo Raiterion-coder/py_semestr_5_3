@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>FlagForm</class>
+ <widget class="QWidget" name="FlagForm">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>480</width><height>320</height></rect></property>
+  <layout class="QVBoxLayout" name="v">
+   <item><widget class="QLabel" name="flagLabel"><property name="text"><string>Флаг</string></property></widget></item>
+   <item>
+    <layout class="QHBoxLayout" name="h">
+     <item><widget class="QPushButton" name="createBtn"><property name="text"><string>Создать флаг</string></property></widget></item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

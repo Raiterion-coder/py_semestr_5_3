@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ImageForm</class>
+ <widget class="QWidget" name="ImageForm">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>640</width><height>480</height></rect></property>
+  <layout class="QVBoxLayout" name="v">
+   <item><widget class="QLabel" name="imageLabel"><property name="text"><string>Здесь будет изображение</string></property></widget></item>
+   <item>
+    <layout class="QHBoxLayout" name="h">
+     <item><widget class="QPushButton" name="openBtn"><property name="text"><string>Открыть</string></property></widget></item>
+     <item><widget class="QComboBox" name="channelBox"><item><property name="text"><string>Все</string></property></item><item><property name="text"><string>R</string></property></item><item><property name="text"><string>G</string></property></item><item><property name="text"><string>B</string></property></item></widget></item>
+     <item><widget class="QPushButton" name="leftBtn"><property name="text"><string>Повернуть влево</string></property></widget></item>
+     <item><widget class="QPushButton" name="rightBtn"><property name="text"><string>Повернуть вправо</string></property></widget></item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

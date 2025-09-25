@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>LForm</class>
+ <widget class="QWidget" name="LForm">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>800</width><height>600</height></rect></property>
+  <layout class="QVBoxLayout" name="v">
+   <item><widget class="QLabel" name="drawArea"/></item>
+   <item>
+    <layout class="QHBoxLayout" name="h">
+     <item><widget class="QSlider" name="iterSlider"><property name="orientation"><enum>Qt::Horizontal</enum></property></widget></item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
